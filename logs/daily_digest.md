@@ -1,4 +1,4 @@
-# Daily Digest - 26-12-2026
+# Daily Digest - 27-12-2026
 
 Profiles: Dr. Priya Sharma, Dr. James Chen, Dr. Ananya Patel, Dr. Michael O'Brien, Dr. Sarah Williams
 Today: **0 new** | **0 high match** | Apply Queue: 20
